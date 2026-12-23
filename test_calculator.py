@@ -17,3 +17,15 @@ def test_subtract_negative_numbers():
 
 def test_subtract_zero():
     assert subtract(5, 0) == 5
+
+
+
+import pytest
+
+def test_subtract_rejects_string():
+    with pytest.raises(TypeError):
+        subtract("10", 5)
+
+def test_subtract_rejects_boolean():
+    with pytest.raises(TypeError):
+        subtract(True, 5)
