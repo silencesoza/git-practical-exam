@@ -10,3 +10,5 @@ def subtract(a, b):
         raise TypeError("Second argument must be a number")
 
     return a - b
+def multiple(a, b):
+    return a * b

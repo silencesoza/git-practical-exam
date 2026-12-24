@@ -1,4 +1,4 @@
-from calculator import add, subtract
+from calculator import add, subtract ,multiple
 
 def test_add():
     assert add(5, 3) == 8
@@ -18,7 +18,8 @@ def test_subtract_negative_numbers():
 def test_subtract_zero():
     assert subtract(5, 0) == 5
 
-
+def test_multiple():
+    assert multiple(5, 3) == 15
 
 import pytest
 
